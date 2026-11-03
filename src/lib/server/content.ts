@@ -90,12 +90,16 @@ function labels(v: unknown): string[] {
 
 export interface EssayMeta {
 	slug: string;
+	/** Where the essay lives: /essays/<slug>, or /<slug> when unlisted. Not URL-encoded. */
+	url: string;
 	title: string;
 	date: When;
 	lastUpdated: When | null;
 	labels: string[];
 	mermaid: boolean;
 	published: boolean;
+	/** `unlisted: true`: built and reachable by link, but kept off lists and out of search. */
+	unlisted: boolean;
 }
 
 export interface Essay extends EssayMeta {
@@ -104,22 +108,36 @@ export interface Essay extends EssayMeta {
 
 function essayMeta(path: string, raw: string): EssayMeta {
 	const { data } = matter(raw);
+	const slug = slugOf(path);
+	const unlisted = data.unlisted === true;
 	return {
-		slug: slugOf(path),
-		title: String(data.title ?? slugOf(path)),
+		slug,
+		url: unlisted ? `/${slug}` : `/essays/${slug}`,
+		title: String(data.title ?? slug),
 		date: when(data.date),
 		lastUpdated: data.last_updated ? when(data.last_updated) : null,
 		labels: labels(data.labels),
 		mermaid: data.mermaid === true,
-		published: isPublished(data)
+		published: isPublished(data),
+		unlisted
 	};
 }
 
-export function listEssays(): EssayMeta[] {
+function publishedEssays(): EssayMeta[] {
 	return Object.entries(essayFiles)
 		.map(([path, raw]) => essayMeta(path, raw))
 		.filter((e) => e.published)
 		.sort((a, b) => b.date.key - a.date.key);
+}
+
+/** Essays for the Thoughts list. Unlisted ones are left out. */
+export function listEssays(): EssayMeta[] {
+	return publishedEssays().filter((e) => !e.unlisted);
+}
+
+/** Unlisted essays, which are served from the site root at /<slug>. */
+export function listUnlistedEssays(): EssayMeta[] {
+	return publishedEssays().filter((e) => e.unlisted);
 }
 
 export async function getEssay(slug: string): Promise<Essay | null> {

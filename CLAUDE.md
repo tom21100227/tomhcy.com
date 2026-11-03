@@ -37,17 +37,18 @@ npm run check        # svelte-check (types + templates); keep it at 0 errors
 ## Layout of the Repo
 
 - `src/routes/` — pages. `+layout.ts` sets `prerender = true` and `trailingSlash = 'never'`.
-  - `/` home, `/now`, `/essays` + `/essays/[slug]`, `/projects` + `/projects/[slug]`, `/resume`, `/404`.
+  - `/` home, `/now`, `/essays` + `/essays/[slug]`, `/projects` + `/projects/[slug]`, `/resume`, `/404`, and `/[slug]` for unlisted essays.
   - Index pages (`now`, `essays`, `projects`) set `trailingSlash = 'always'` in `+page.ts` so they build to `index.html` folders. Detail pages keep `'never'` so they build to `essays/<slug>.html`, which are the URLs the old Jekyll site published. Do not change these without also handling redirects.
 - `src/content/` — markdown with YAML front matter, unchanged from the Jekyll era.
-  - `essays/*.md`: `title`, `date`, optional `last_updated`, `labels`, `published`, optional `mermaid: true`.
+  - `essays/*.md`: `title`, `date`, optional `last_updated`, `labels`, `published`, optional `mermaid: true`, optional `unlisted: true`.
   - `projects/*.md`: `title`, `date` (`YYYY`, `YYYY-MM`, `YYYY-MM-DD`, or `present`), optional `startDate`, `labels`, `summary`, optional `projecturl`, `image`, `published`. Body is optional.
   - `now.md`: the Now page body.
   - `published: false` or `draft: true` hides content and skips prerendering it.
-- `src/lib/server/` — build-time only. `content.ts` loads markdown via `import.meta.glob` + gray-matter and exposes `listEssays`, `getEssay`, `listProjects`, `getProject`, `getNow`. `markdown.ts` is the shared markdown-it with Shiki dual-theme highlighting; ```mermaid fences pass through as `<pre class="mermaid">` for the client.
+  - `unlisted: true` (essays only) builds the page at the site root, `/<slug>`, with `noindex`, and leaves it off the Thoughts list. Its `/essays/<slug>` URL becomes a redirect to `/<slug>`. Share these by link.
+- `src/lib/server/` — build-time only. `content.ts` loads markdown via `import.meta.glob` + gray-matter and exposes `listEssays`, `listUnlistedEssays`, `getEssay`, `listProjects`, `getProject`, `getNow`. `markdown.ts` is the shared markdown-it with Shiki dual-theme highlighting; ```mermaid fences pass through as `<pre class="mermaid">` for the client.
 - `src/lib/data/bio.json` — JSON Resume. The home page renders `basics.label` and `basics.summary` from it; `/resume` renders the rest; the footer takes GitHub/LinkedIn URLs from `basics.profiles`. Edit the bio here, not in components.
 - `src/lib/site.ts` — constants: name variants for the cycler, API URLs, Strava and tomtopia links.
-- `src/lib/components/` — `Nav` (name cycler on the home page), `NowBox` (live box), `Footer`, `ThemeToggle`.
+- `src/lib/components/` — `Nav` (name cycler on the home page), `NowBox` (live box), `Footer`, `ThemeToggle`, `EssayArticle` (shared by both essay routes).
 - `static/` — copied verbatim: `img/`, `CNAME`, `favicon.ico`, `robots.txt`, `.nojekyll`, `metrics.js`.
 - `.github/workflows/main.yml` — `npm ci && npm run build`, upload `build/` to Pages on push to `main`.
 
