@@ -8,7 +8,7 @@ This page is a [now page](https://nownownow.com/about), you should consider addi
 
 ## Location
 
-I'm in La Jolla, California for my job at Salk Institute as a research assistant in Talmo Lab.
+Entering my second year living in San Diego.
 
 ## Life
 
@@ -20,7 +20,7 @@ I am on a journey to shift away from consuming vertical video less than a minute
 
 ## Work
 
-I'm currently working on the phenoinformatics team in Talmo Lab. Some MLOps (as in I sit there while the MLs operate themselves) and some working with mice. My main project involved a longitudinal study for pathogenesis of ALS using SOD1<sup>G93A</sup> mice. It's been fulfilling and busy!
+I'm currently working on the phenoinformatics team in Talmo Lab. Some MLOps (as in I sit there while the MLs operate themselves) and some working with mice. My main project involved a longitudinal study for pathogenesis of ALS using SOD1<sup>G93A</sup> mice.
 
 ## Learning
 
@@ -32,8 +32,7 @@ I'm currently reading [Poverty, by America](https://www.goodreads.com/en/book/sh
 
 Next on the list:
 
-[The Unbearable Lightness of Being](https://www.goodreads.com/book/show/9717.The_Unbearable_Lightness_of_Being), bought the book a long time ago because of a tiktok quote but never picked it up. 
-Fluent Python by Luciano Ramalho. I want to learn more about how to write pythonic code. Recommended by Patrick.
+[The Unbearable Lightness of Being](https://www.goodreads.com/book/show/9717.The_Unbearable_Lightness_of_Being), bought the book a long time ago because of a tiktok quote but never picked it up.
 
 ## Thinking about
 

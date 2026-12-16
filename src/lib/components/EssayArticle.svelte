@@ -28,7 +28,7 @@
 
 <article>
 	<header class="article-head">
-		<h2 class="page-title">{@html essay.title}</h2>
+		<h1 class="page-title">{@html essay.title}</h1>
 		<p class="article-meta">
 			{#if essay.date.iso}
 				<time datetime={essay.date.iso}>{essay.date.display}</time>

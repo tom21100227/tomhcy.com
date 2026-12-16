@@ -10,7 +10,7 @@
 	<link rel="canonical" href="{site.url}/projects/" />
 </svelte:head>
 
-<h2 class="page-title">Tinkering</h2>
+<h1 class="page-title">Tinkering</h1>
 <p class="lede">Things I've built, for work and for fun.</p>
 
 <ul class="list">

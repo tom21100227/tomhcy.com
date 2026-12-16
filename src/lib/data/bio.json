@@ -1,217 +1,278 @@
 {
-  "basics": {
-    "name": "Tom Han Chongye",
-    "label": "Research Assistant at <a href=\"https://www.salk.edu/\">Salk Institute</a>",
-    "picture": "img/me.jpeg",
-    "email": "portfolio@tomhcy.com",
-    "phone": "",
-    "website": "https://tomhcy.com",
-    "summary": "I'm a research assistant at <a href=\"https://talmolab.org/\">Talmo Lab in Salk Institute</a>. My main project is a longitudinal home cage monitoring experiment where we use deep learning powered techniques to detect prodromal behavioral biomarkers of ALS. <br> <br>Outside of lab, I feel most alive when I am on my bike exploring what San Diego county has to offer (see strava for evidence).",
-    "location": {
-      "address": "",
-      "postalCode": "",
-      "city": "La Jolla",
-      "countryCode": "USA",
-      "region": "California"
-    },
-    "profiles": [
-      {
-        "network": "github",
-        "username": "tom21100227",
-        "url": "http://github.com/tom21100227"
-      },
-      {
-        "network": "linkedin",
-        "username": "chongye-tom-han",
-        "url": "http://linkedin.com/in/chongye-tom-han"
-      }
-    ],
-    "taglines": [
-      "Check out my <a href=\"https://www.discogs.com/user/ThomHan/collection\">Vinyl Collection on Discogs</a>!",
-      "See what I've been watching on <a href=\"https://letterboxd.com/Tom_Han/\">Letterboxd</a>.",
-      "Visit <a href=\"https://tomtopia.com\">Tomtopia</a>!",
-      "Less than 30% AI-generated content, I promise.",
-      "This tagline is written by Claude Code.",
-      "Did I mention that I am an AMC A-lister that can watch up to 4 movies a week in any premium format?"
-    ]
-  },
-  "interests": [
-    {
-      "name": "Computational Biology"
-    },
-    {
-      "name": "Computer Vision"
-    },
-    {
-      "name": "AI/ML"
-    },
-    {
-      "name": "<a href=\"https://www.discogs.com/user/ThomHan/collection\">Vinyl Collection</a>"
-    },
-    {
-      "name": "<a href=\"https://letterboxd.com/Tom_Han/\">Movies</a>"
-    }
-  ],
-  "skills": [
-    {
-      "name": "Languages and Frameworks",
-      "keywords": [
-        "Python",
-        "R",
-        "bash/zsh scripting",
-        "Swift/SwiftUI",
-        "Java",
-        "C/C++",
-        "SQL"
-      ]
-    },
-    {
-      "name": "Software",
-      "keywords": ["Git", "Docker", "Jupyter Notebook", "LLDB/GDB", "XCode"]
-    },
-    {
-      "name": "Data Science",
-      "keywords": [
-        "NumPy",
-        "Pandas",
-        "SciPy",
-        "tidyverse",
-        "ggplot2",
-        "Matplotlib"
-      ]
-    },
-    {
-      "name": "Machine Learning",
-      "keywords": ["PyTorch", "TensorFlow with Keras"]
-    },
-    {
-      "name": "Wet Lab",
-      "keywords": [
-        "Molecular Cloning",
-        "qPCR",
-        "Next Generation Sequencing",
-        "Western Blot"
-      ]
-    }
-  ],
-  "education": [
-    {
-      "institution": "Bowdoin College, Brunswick, ME",
-      "area": "Molecular and Cellular Biology, Computer Science",
-      "studyType": "B.A.",
-      "startDate": "2021-09-01",
-      "endDate": "2025-05-24",
-      "courses": [
-        "MATH 3606 - Advanced Bayesian Statistics",
-        "CSCI 3250 - Computational Geometry",
-        "CSCI 3465 - Financial Machine Learning",
-        "CSCI 3485 - Deep Learning for Computer Vision",
-        "CSCI 2400 - Artificial Intelligence",
-        "CSCI 2335 - Software Engineering",
-        "BIOL 3333 - Advanced Molecular and Cellular Biology",
-        "BIOL 2557 - Immunology",
-        "NEUR 2504 - Cellular Signalling",
-        "NEUR 2510 - Neuropharmacology"
-      ],
-      "gpa": "3.89/4.0 Major GPA: (CS: 4.0/4.0, Bio: 3.93/4.0)"
-    }
-  ],
-  "work": [
-    {
-      "company": "Salk Institute for Biological Studies",
-      "position": "Research Assistant II",
-      "location": "La Jolla, CA",
-      "website": "https://talmolab.org/",
-      "url": "https://talmolab.org/",
-      "startDate": "2025",
-      "endDate": "Present",
-      "summary": "Joint position in Dr. Talmo Pereira and Dr. Eiman Azim's labs in the phenoinformatics group.",
-      "highlights": [
-        "Oral presentation at Project ALS Core Meetings, Poster at SfN 2025"
-      ]
-    },
-    {
-      "company": "Bowdoin College Neuroscience Department",
-      "position": "Research Assistant",
-      "location": "Brunswick, ME",
-      "website": "github.com/HorchLab",
-      "url": "github.com/HorchLab",
-      "startDate": "2023",
-      "endDate": "2025",
-      "summary": "Honors Student for Dr. Hadley Horch",
-      "highlights": [
-        "Created a novel analysis pipeline for flight behavior in G. bimaculatus from data collection to analysis report.",
-        "Conducted full time original research to understand the basis of adaptive behaviors and plasticity in adult crickets.",
-        "Processed over 100+ GB of high throughput pose estimation data, reduced analysis runtime by 50%"
-      ]
-    },
-    {
-      "company": "Bowdoin College Center for Learning and Teaching",
-      "position": "Learning Assistant and Grader",
-      "location": "Brunswick, ME",
-      "website": "bowdoin.edu/baldwin-center",
-      "url": "bowdoin.edu/baldwin-center",
-      "startDate": "2023",
-      "endDate": "2025",
-      "summary": "Assisting in the teaching of undergraduate courses in computer science and mathematics.",
-      "highlights": [
-        "I was learning assistant and/or grader for the following class: ",
-        "<strong>Deep Learning for Computer Vision</strong> with Professor Jeova Farias (2025 Spring)",
-        "<strong>Artificial Intelligence</strong> with Professor Jeova Farias (2025 Spring)",
-        "<strong>Foundations of Computer Systems</strong> with Professor Sean Barker and Stephen Houser (2024 Spring/Fall)",
-        "<strong>Intro to Data Science</strong> with Professor Jack O'Brien (2024 Fall)",
-        "<strong>Data Structures and Algorithms</strong> with Professor Dave Byrd (2023 Spring/Fall)"
-      ]
-    },
-    {
-      "name": "Bowdoin College Information Technology",
-      "company": "Bowdoin College Information Technology",
-      "url": "https://bowdoin.edu/it",
-      "website": "https://bowdoin.edu/it",
-      "location": "Brunswick, ME",
-      "description": "Campus IT services",
-      "summary": "Campus IT services",
-      "position": "ETS Student Technician",
-      "startDate": "2022",
-      "endDate": "2025",
-      "highlights": [
-        "Assist in event production and provide technical support for various campus events, such as commencement, guest lecturers, and student-led plays.",
-        "Used TeamDynamix ITSM to generate/maintain detailed ticket records and update documentation",
-        "Mentored and trained new technicians alongside the Event Production Coordinator"
-      ]
-    }
-  ],
-  "volunteer": [
-    {
-      "organization": "Chinese Student Association, Bowdoin College",
-      "position": "President and Co-founder",
-      "startDate": "2022-09-01",
-      "endDate": "2025-05-24",
-      "summary": "Co-founded the first affinity group at Bowdoin College for Chinese and Chinese American students. Organizing cultural events, engaging on average 150+ participants for 10 events per semester, fostering a supportive and strong community for Chinese students and faculties at Bowdoin College."
-    }
-  ],
-  "awards": [
-    {
-      "title": "CS Senior Book Award",
-      "date": "2025-03-15",
-      "awarder": "Bowdoin College CS Department",
-      "summary": "Awarded to Senior in CS major demonstrated excellence in coursework and incorpated concepts in CS in their research works."
-    },
-    {
-      "title": "Sarah and James Bowdoin Scholar",
-      "date": "2024, 2025 (Twice)",
-      "awarder": "Bowdoin College",
-      "summary": "Similar to Dean's List, Awarded for academic excellence. "
-    }
-  ],
-  "languages": [
-    {
-      "language": "English",
-      "fluency": "Native or Bilingual Proficiency"
-    },
-    {
-      "language": "Chinese",
-      "fluency": "Native or Bilingual Proficiency"
-    }
-  ]
+	"basics": {
+		"name": "Chongye (Tom) Han",
+		"label": "Research Assistant II at <a href=\"https://www.salk.edu/\">Salk Institute</a>",
+		"picture": "img/me.jpeg",
+		"email": "portfolio@tomhcy.com",
+		"phone": "",
+		"website": "https://tomhcy.com",
+		"summary": "I'm a research assistant at <a href=\"https://talmolab.org/\">Talmo Lab in Salk Institute</a>. My main project is a longitudinal home cage monitoring experiment where we use deep learning powered techniques to detect prodromal behavioral biomarkers of ALS. <br> <br>Outside of lab, I feel most alive when I am on my bike exploring what San Diego county has to offer (see strava for evidence).",
+		"researchInterests": "Computational and systems neuroscience; machine learning and behavioral modeling for early detection and interpretation of neurodegenerative disease progression using continuous, high-throughput behavioral monitoring.",
+		"location": {
+			"address": "",
+			"postalCode": "",
+			"city": "La Jolla",
+			"countryCode": "USA",
+			"region": "California"
+		},
+		"profiles": [
+			{
+				"network": "github",
+				"username": "tom21100227",
+				"url": "https://github.com/tom21100227"
+			},
+			{
+				"network": "linkedin",
+				"username": "chongye-tom-han",
+				"url": "https://linkedin.com/in/chongye-tom-han"
+			}
+		],
+		"taglines": [
+			"Check out my <a href=\"https://www.discogs.com/user/ThomHan/collection\">Vinyl Collection on Discogs</a>!",
+			"See what I've been watching on <a href=\"https://letterboxd.com/Tom_Han/\">Letterboxd</a>.",
+			"Visit <a href=\"https://tomtopia.com\">Tomtopia</a>!",
+			"Less than 30% AI-generated content, I promise.",
+			"This tagline is written by Claude Code.",
+			"Did I mention that I am an AMC A-lister that can watch up to 4 movies a week in any premium format?"
+		]
+	},
+	"education": [
+		{
+			"institution": "Bowdoin College, Brunswick, ME",
+			"area": "Molecular and Cellular Biology (Honors) and Computer Science; Minor in Mathematics",
+			"studyType": "B.A.",
+			"startDate": "2021-09",
+			"endDate": "2025-05",
+			"date": "May 2025",
+			"gpa": "3.89/4.00",
+			"thesis": "Exploring Auditory Compensatory Neuroplasticity and Negative Phonotactic Behavior in <em>G. bimaculatus</em> Through Computer Vision and Machine Learning-Driven Analysis"
+		}
+	],
+	"work": [
+		{
+			"company": "Salk Institute for Biological Studies",
+			"position": "Research Assistant II",
+			"location": "La Jolla, CA",
+			"url": "https://talmolab.org/",
+			"startDate": "2025-07",
+			"endDate": "Present",
+			"date": "Jul 2025 – present",
+			"summary": "Advisors: Talmo Pereira, Ph.D., and Eiman Azim, Ph.D.",
+			"highlights": [
+				"Developed an age-conditioned deep-learning classifier that distinguished <em>SOD1<sup>G93A</sup></em> mice from wild-type controls using home-cage behavior as early as postnatal day 50 in preliminary analyses.",
+				"Built a behavioral-aging model from home-cage behavior, revealing genotype-dependent behavioral-age divergence by postnatal day 70.",
+				"Built and maintain the Salk behavioral core’s continuous home-cage monitoring platform, spanning acquisition, pose estimation, and analysis; tracked 130,000+ animal-hours across 53,000+ video-hours and contributed data to the multi-lab Days of our Mice (DooM) social-behavior benchmark.",
+				"Contribute to SLEAP and related open-source pose-estimation libraries; mentor two undergraduate researchers in behavioral-data analysis and present the lab’s research to high-school educators through Salk Education Outreach."
+			]
+		},
+		{
+			"company": "Bowdoin College",
+			"position": "Research Associate in Neuroscience",
+			"location": "Brunswick, ME",
+			"url": "https://github.com/HorchLab",
+			"startDate": "2023-05",
+			"endDate": "2025-05",
+			"date": "May 2023 – May 2025",
+			"summary": "Advisors: Hadley W. Horch, Ph.D., and John D. O’Brien, Ph.D.",
+			"highlights": [
+				"Built an end-to-end DeepLabCut pipeline for cricket flight-behavior experiments, from data collection and pose estimation through automated analysis and reporting.",
+				"Analyzed negative phonotaxis in <em>G. bimaculatus</em> to investigate auditory compensatory neuroplasticity and adaptive behavior.",
+				"Processed 100+ GB of pose-tracking data and reduced analysis runtime by 50% through experiment-pipeline automation."
+			]
+		},
+		{
+			"company": "Bowdoin College",
+			"position": "Life Science Research Fellow",
+			"location": "Brunswick, ME",
+			"startDate": "2022-06",
+			"endDate": "2023-01",
+			"date": "Jun 2022 – Jan 2023",
+			"summary": "Advisor: Michael F. Palopoli, Ph.D.",
+			"highlights": [
+				"Analyzed ATAC-seq data from <em>D. melanogaster</em> brains to identify regulatory elements associated with neural development.",
+				"Built an HPC-based sequencing pipeline in Bash, Python, and Java and fit hidden Markov models to genomic data.",
+				"Identified 2,000+ candidate novel enhancer sites in the <em>D. melanogaster</em> genome."
+			]
+		}
+	],
+	"manuscripts": [
+		{
+			"citation": "Li, Y., Ketterer-Sykes, E. B., Ling, L., Andrews, N. A., <strong>Han, C.</strong>, Liao, C., Lee, C.-T., Lee, K.-F.*, &amp; Pereira, T. D.* Dual cognitive and motor phenotyping for early detection of AD progression in mouse models. <em>(Manuscript in preparation; *co-corresponding authors.)</em>"
+		},
+		{
+			"citation": "<strong>Han, C.</strong>, O’Brien, J. D., &amp; Horch, H. W. Computer-vision and machine-learning analysis of auditory compensatory neuroplasticity and negative phonotaxis in <em>Gryllus bimaculatus</em>. <em>(Manuscript in preparation.)</em>"
+		},
+		{
+			"citation": "Marks, M., Yang, R., Liu, Z., Ye, R., Scaria, L. K., Golden, S. A., Sun, J. J., Pereira, T., Kennedy, A., &amp; Days of our Mice Consortium (incl. <strong>Han, C.</strong>). A community benchmark enables high-resolution, lab-invariant quantification of mouse social behavior. <em>(Manuscript in preparation; contributed home-cage pose-tracking data as a consortium member.)</em>"
+		}
+	],
+	"presentations": [
+		{
+			"date": "Nov 2026",
+			"venue": "SfN",
+			"citation": "<strong>Han, C.</strong>, Davis, E., Andrews, N., Li, Y., Azim, E., &amp; Pereira, T. D. Lifelong home-cage behavioral fingerprints detect pre-symptomatic ALS disease signature in <em>SOD1<sup>G93A</sup></em> mice [Poster]. <em>Society for Neuroscience 2026</em>, Washington, DC."
+		},
+		{
+			"date": "Nov 2026",
+			"venue": "SfN",
+			"citation": "Li, Y., Ketterer-Sykes, E., Ling, L., Andrews, N., <strong>Han, C.</strong>, Chou, R., Liao, C., Lee, C.-T., Lee, K.-F., &amp; Pereira, T. D. Dual cognitive and motor phenotyping for early detection of Alzheimer’s disease progression in mouse models [Poster]. <em>Society for Neuroscience 2026</em>, Washington, DC."
+		},
+		{
+			"date": "Nov 2025",
+			"venue": "SfN",
+			"citation": "Davis, E.*, <strong>Han, C.</strong>*, Nono, N., Maree, L., Andrews, N., Shaikh, M., Azim, E., &amp; Pereira, T. D. Continuous home-cage monitoring for identifying novel behavioral signatures of ALS [Poster]. <em>Society for Neuroscience 2025</em>, San Diego, CA. <em>*Equal contribution.</em>"
+		},
+		{
+			"date": "Oct 2024",
+			"venue": "SfN",
+			"citation": "Gary, K., <strong>Han, C.</strong>, Kang, R., McLemore, S., &amp; Horch, H. W. Influence of semaphorins on development, adult neuroplasticity, and behavior [Poster]. <em>Society for Neuroscience 2024</em>, Chicago, IL."
+		},
+		{
+			"date": "Aug 2023",
+			"venue": "N-TrAMs",
+			"citation": "<strong>Han, C.</strong>, O’Brien, J., &amp; Horch, H. W. A novel in-depth analysis method of <em>semaphorin1a.2</em> knockdown impacts on negative phonotaxis using DeepLabCut [Poster]. <em>Non-Traditional Arthropod Model Systems (N-TrAMs) 2023</em>, Brunswick, ME."
+		}
+	],
+	"awards": [
+		{
+			"title": "Sarah and James Bowdoin Scholar (Dean’s List)",
+			"date": "Aug 2024; May 2025"
+		},
+		{
+			"title": "Computer Science Senior Book Award",
+			"date": "Apr 2025"
+		},
+		{
+			"title": "Fall Research Grant, John L. Roberts Fund",
+			"date": "Oct 2024"
+		},
+		{
+			"title": "Peter J. Grua and Mary G. O’Connell Faculty/Student Research Fund",
+			"date": "Sep 2024"
+		},
+		{
+			"title": "Surdna Foundation Undergraduate Research Fellowship",
+			"date": "May 2024"
+		},
+		{
+			"title": "Kibbe Science Fellowship",
+			"date": "May 2023"
+		},
+		{
+			"title": "Bowdoin College Life Science Fellowship",
+			"date": "May 2022"
+		}
+	],
+	"skills": [
+		{
+			"name": "Machine learning & modeling",
+			"keywords": ["PyTorch", "TensorFlow/Keras", "autoencoders", "hidden Markov models"]
+		},
+		{
+			"name": "Behavioral analysis & CV",
+			"keywords": ["SLEAP", "DeepLabCut", "Keypoint-MoSeq", "SimBA", "JAX-Behavioral-Classifier"]
+		},
+		{
+			"name": "Programming & computing",
+			"keywords": [
+				"Python",
+				"R",
+				"Bash/Zsh",
+				"Java",
+				"C/C++",
+				"Swift",
+				"JavaScript (React, Next.js)",
+				"pandas",
+				"NumPy",
+				"SciPy",
+				"matplotlib",
+				"Seaborn",
+				"tidyverse",
+				"ggplot2",
+				"high-performance computing"
+			]
+		},
+		{
+			"name": "Laboratory",
+			"keywords": [
+				"PCR",
+				"qPCR",
+				"Western blotting",
+				"plasmid extraction",
+				"Gibson Assembly",
+				"confocal microscopy"
+			]
+		}
+	],
+	"languages": [
+		{
+			"language": "English",
+			"fluency": "Native or Bilingual"
+		},
+		{
+			"language": "Mandarin Chinese",
+			"fluency": "Native or Bilingual"
+		}
+	],
+	"teaching": [
+		{
+			"institution": "Bowdoin College",
+			"location": "Brunswick, ME",
+			"position": "Teaching Assistant and Grader, Department of Computer Science",
+			"date": "2023 – 2025",
+			"courses": [
+				{ "course": "Artificial Intelligence (CSCI 2400)", "role": "teaching assistant", "term": "Spring 2025" },
+				{ "course": "Deep Learning for Computer Vision (CSCI 3485)", "role": "grader", "term": "Spring 2025" },
+				{ "course": "Foundations of Computer Systems (CSCI 2330)", "role": "teaching assistant", "term": "Spring & Fall 2024" },
+				{ "course": "Data Structures and Algorithms (CSCI 2101)", "role": "teaching assistant", "term": "Spring & Fall 2023" }
+			]
+		}
+	],
+	"volunteer": [
+		{
+			"organization": "Salk STEM Educators Summit, Salk Institute for Biological Studies",
+			"location": "La Jolla, CA",
+			"position": "Scientist Volunteer, Education Outreach",
+			"date": "Sep 2026",
+			"highlights": [
+				"Presented the lab’s home-cage behavioral-monitoring and machine-learning research to Southern California high-school teachers and co-developed NGSS-aligned lesson plans introducing computational and AI-era skills to their students."
+			]
+		},
+		{
+			"organization": "Chinese Student Association, Bowdoin College",
+			"location": "Brunswick, ME",
+			"position": "Co-Founder and Club Leader",
+			"date": "Aug 2023 – May 2025",
+			"highlights": [
+				"Co-founded Bowdoin’s first affinity group for Chinese and Chinese American students, building an inclusive community for international and domestic students.",
+				"Organized weekly programs and major cultural events, including hot pot nights and Lunar New Year celebrations."
+			]
+		},
+		{
+			"organization": "iGEM High School Team, Beijing National Day School",
+			"location": "Beijing, China",
+			"position": "Team Leader (2019–2020); Team Member (2018–2019)",
+			"date": "2018 – 2020",
+			"highlights": [
+				"Led BNDS_China, a 20-member team, in two annual iGEM competitions: <em>BACloth</em> (bacterial-cellulose textiles, 2020) and <em>A Dream of Red Lacquer</em> (biosynthesis of lacquer and carmine in <em>E. coli</em> and <em>S. cerevisiae</em>, 2019)."
+			]
+		}
+	],
+	"interests": [
+		{
+			"name": "Computational Biology"
+		},
+		{
+			"name": "Computer Vision"
+		},
+		{
+			"name": "AI/ML"
+		},
+		{
+			"name": "<a href=\"https://www.discogs.com/user/ThomHan/collection\">Vinyl Collection</a>"
+		},
+		{
+			"name": "<a href=\"https://letterboxd.com/Tom_Han/\">Movies</a>"
+		}
+	]
 }

@@ -19,7 +19,7 @@
 	--mono: 'Spline Sans Mono', ui-monospace, Menlo, Consolas, monospace;
 }
 @media (prefers-color-scheme: dark) {
-	:root:not([data-theme='light']) {
+	:root {
 		--paper: #17191c;
 		--ink: #e6e4df;
 		--muted: #949aa0;
@@ -32,43 +32,6 @@
 		--art-a: #3a3f45;
 	}
 }
-:root[data-theme='dark'] {
-	--paper: #17191c;
-	--ink: #e6e4df;
-	--muted: #949aa0;
-	--rule: #34383d;
-	--rule-strong: #e6e4df;
-	--link: #85bedf;
-	--teak: #ce9159;
-	--teak-glow: rgba(206, 145, 89, 0.28);
-	--code-bg: #1f2226;
-	--art-a: #3a3f45;
-}
-
-/* Theme changes cross-fade the whole page together. src/lib/theme.svelte.ts
-   holds this attribute for the length of the swap, so the transition exists
-   only then and never touches hover states or the brat easter egg.
-   Duration must match SWAP_MS in that file. */
-:root[data-theme-switching],
-:root[data-theme-switching] *,
-:root[data-theme-switching] *::before,
-:root[data-theme-switching] *::after {
-	transition:
-		background-color 240ms ease,
-		border-color 240ms ease,
-		color 240ms ease,
-		fill 240ms ease,
-		stroke 240ms ease !important;
-}
-/* Asked for less motion: swap instantly instead. */
-@media (prefers-reduced-motion: reduce) {
-	:root[data-theme-switching],
-	:root[data-theme-switching] *,
-	:root[data-theme-switching] *::before,
-	:root[data-theme-switching] *::after {
-		transition: none !important;
-	}
-}
 
 /* ---- base ---- */
 *,
@@ -78,8 +41,8 @@
 }
 html {
 	background: var(--paper);
-	/* Base size lives on html so every rem below scales with it. */
-	font-size: 21px;
+	/* Base size lives on html (131.25% = 21px at default 16px) so every rem scales with user preference. */
+	font-size: 131.25%;
 }
 body {
 	margin: 0;
@@ -184,27 +147,29 @@ pre {
 	font-weight: 500;
 	line-height: inherit;
 }
-.brand a {
-	color: var(--ink);
-}
-.brand a:hover {
-	color: var(--teak);
-	text-decoration: none;
-}
-.theme {
+.skip {
+	position: absolute;
+	left: -9999px;
+	top: 12px;
 	font-family: var(--mono);
 	font-size: 0.78rem;
-	letter-spacing: 0.04em;
-	color: var(--muted);
+	padding: 6px 10px;
+	background: var(--paper);
+	color: var(--ink);
+	border: 1px solid var(--link);
+	z-index: 100;
 }
-.theme:hover {
+.skip:focus {
+	left: 12px;
+}
+.brand a,
+.brand button {
 	color: var(--ink);
 }
-.nav .theme {
-	margin-left: auto;
-}
-.theme-narrow {
-	display: none;
+.brand a:hover,
+.brand button:hover {
+	color: var(--teak);
+	text-decoration: none;
 }
 .nav > a[aria-current='page'] {
 	color: var(--ink);
@@ -684,14 +649,10 @@ pre {
 	background-color: var(--code-bg) !important;
 }
 @media (prefers-color-scheme: dark) {
-	:root:not([data-theme='light']) .prose .shiki,
-	:root:not([data-theme='light']) .prose .shiki span {
+	.prose .shiki,
+	.prose .shiki span {
 		color: var(--shiki-dark);
 	}
-}
-:root[data-theme='dark'] .prose .shiki,
-:root[data-theme='dark'] .prose .shiki span {
-	color: var(--shiki-dark);
 }
 
 /* Shims for Bootstrap utility classes still present in older content. */
@@ -732,6 +693,14 @@ pre {
 }
 
 /* ---- resume ---- */
+.cv-label {
+	font-family: var(--mono);
+	font-size: 0.72rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--teak);
+	margin-right: 0.45em;
+}
 .cv-section {
 	margin: 36px 0 0;
 }
@@ -748,9 +717,12 @@ pre {
 }
 .cv-item {
 	display: grid;
-	grid-template-columns: 7em minmax(0, 1fr);
+	grid-template-columns: 9.5em minmax(0, 1fr);
 	column-gap: 20px;
 	padding: 10px 0;
+}
+.cv-item-compact {
+	padding: 6px 0;
 }
 .cv-item .when {
 	font-family: var(--mono);
@@ -759,6 +731,14 @@ pre {
 	color: var(--muted);
 	padding-top: 0.35em;
 	font-variant-numeric: tabular-nums;
+}
+.cv-item-compact .when {
+	padding-top: 0.25em;
+}
+.cv-item .when-sub {
+	display: block;
+	margin-top: 2px;
+	color: var(--teak);
 }
 .cv-item h3 {
 	font-size: 1.08rem;
@@ -773,6 +753,16 @@ pre {
 .cv-item p {
 	margin: 6px 0 0;
 }
+.cv-item .cv-advisors,
+.cv-item .cv-thesis {
+	font-size: 0.95rem;
+	color: var(--muted);
+}
+.cv-item .cv-citation,
+.cv-item .cv-award {
+	margin: 0;
+	font-size: 0.96rem;
+}
 .cv-item ul {
 	margin: 6px 0 0;
 	padding-left: 1.2em;
@@ -780,6 +770,34 @@ pre {
 }
 .cv-item li {
 	margin-bottom: 3px;
+}
+.cv-pubs {
+	margin: 0;
+	padding-left: 1.2em;
+	font-size: 0.96rem;
+}
+.cv-pubs li {
+	margin-bottom: 10px;
+}
+.cv-pubs li:last-child {
+	margin-bottom: 0;
+}
+.cv-courses {
+	list-style: none;
+	padding-left: 0 !important;
+	margin: 10px 0 0 !important;
+}
+.cv-courses li {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	column-gap: 16px;
+	align-items: baseline;
+	padding: 4px 0;
+	margin-bottom: 2px;
+}
+.cv-courses li > .mono {
+	white-space: nowrap;
+	text-align: right;
 }
 .cv-contact {
 	font-family: var(--mono);
@@ -820,7 +838,7 @@ pre {
 /* ---- phone ---- */
 @media (max-width: 640px) {
 	html {
-		font-size: 18px;
+		font-size: 112.5%;
 	}
 	.wrap {
 		padding-block: 32px 44px;
@@ -840,12 +858,6 @@ pre {
 	.slot {
 		grid-column: 1;
 	}
-	.theme-wide {
-		display: none;
-	}
-	.theme-narrow {
-		display: inline;
-	}
 	.list li,
 	.cv-item,
 	.cv-skills {
@@ -856,5 +868,19 @@ pre {
 	.cv-item .when,
 	.cv-skills dt {
 		padding-top: 0;
+	}
+	.cv-item .when-sub {
+		display: inline;
+		margin-top: 0;
+		margin-left: 0.6em;
+	}
+	.cv-courses li {
+		grid-template-columns: 1fr;
+		row-gap: 2px;
+		padding: 6px 0;
+		margin-bottom: 4px;
+	}
+	.cv-courses li > .mono {
+		text-align: left;
 	}
 }

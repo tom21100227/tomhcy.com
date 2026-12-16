@@ -10,6 +10,6 @@
 	<link rel="canonical" href="{site.url}/now/" />
 </svelte:head>
 
-<h2 class="page-title">Now</h2>
+<h1 class="page-title">Now</h1>
 <p class="lede">What I'm doing, reading, and chewing on this season. Updated whenever it changes.</p>
 <div class="prose">{@html data.html}</div>

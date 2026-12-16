@@ -1,7 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { site } from '$lib/site';
-	import ThemeToggle from './ThemeToggle.svelte';
 
 	const links = [
 		{ href: '/now/', label: 'Now' },
@@ -13,9 +12,7 @@
 	const isHome = $derived(page.url.pathname === '/');
 
 	/** On the home page the name is a toy: click to cycle. Elsewhere it's the way home. */
-	function onBrandClick(e: MouseEvent) {
-		if (!isHome) return;
-		e.preventDefault();
+	function onBrandClick() {
 		nameIndex = (nameIndex + 1) % site.names.length;
 		document.title = site.names[nameIndex];
 	}
@@ -28,7 +25,9 @@
 <nav class="nav" aria-label="Primary">
 	{#if isHome}
 		<h1 class="brand">
-			<a href="/" onclick={onBrandClick} title="Click to cycle my name">{site.names[nameIndex]}</a>
+			<button type="button" onclick={onBrandClick} title="Click to cycle my name">
+				{site.names[nameIndex]}
+			</button>
 		</h1>
 	{:else}
 		<span class="brand"><a href="/">{site.names[0]}</a></span>
@@ -36,5 +35,4 @@
 	{#each links as link (link.href)}
 		<a href={link.href} aria-current={isCurrent(link.href) ? 'page' : undefined}>{link.label}</a>
 	{/each}
-	<ThemeToggle class="theme-wide" />
 </nav>

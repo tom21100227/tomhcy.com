@@ -21,8 +21,9 @@
 </script>
 
 <div class="wrap">
+	<a class="skip" href="#main">Skip to content</a>
 	<Nav />
-	<main>
+	<main id="main">
 		{@render children()}
 	</main>
 	<Footer lastUpdated={data.lastUpdated} />

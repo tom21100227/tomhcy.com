@@ -10,7 +10,7 @@
 	<link rel="canonical" href="{site.url}/essays/" />
 </svelte:head>
 
-<h2 class="page-title">Thoughts</h2>
+<h1 class="page-title">Thoughts</h1>
 <p class="lede">Essays, mostly about tools and the making of this site.</p>
 
 <ul class="list">
